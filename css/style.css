@@ -1,0 +1,176 @@
+
+
+span{
+    color: #091b66;
+    
+    width: 100%;
+    height:auto;
+    float:left;
+    text-align: center;
+    font-size: 25px;
+    padding: 20px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.fill{
+    display: inline-flex;
+    border: 3px solid;
+    color:#091d6b;
+    text-align: center;
+    padding: 2px;
+    border-radius: 6px;
+    margin-left: 8px;
+    padding-bottom: 4px;
+}
+.fill h4{
+    margin-top: 20px;
+}
+.li{
+    padding-left: 20px;
+    padding-right: 20px;
+    text-decoration: none;
+    list-style: none;
+    list-style-type: none;
+    text-decoration: none;
+}
+.inputs li{
+    padding-left: 10px;
+    padding-right: 10px;   
+    list-style: none;
+}
+.aisch{
+    color: #000b39;
+    font-size: xx-large;
+    font-weight: bolder;
+    
+}
+.mybute{
+    padding: 3px 20px!important;
+    border: 1px solid darkgoldenrod!important;
+    border-radius: 25px;
+    box-shadow: 0 1px 1px 1px rgb(231, 231, 231);
+    list-style: none;
+}
+.mybute:hover{
+    padding: 3px 20px!important;
+    border: 1px solid darkgoldenrod!important;
+    border-radius: 25px;
+    box-shadow: 0 1px 1px 1px darkgoldenrod;
+    list-style: none;
+}
+.nav-item1 a{
+    list-style: none;
+}
+.head1 h1{
+    text-align: center;
+    margin-top: 70px;
+   font-weight: 900;
+    color: #000b39;
+   font-style: inherit;
+   height: 70px;
+   font-family: sans-serif;
+   
+}
+
+.umera .amy img{
+    width: 60px;
+    height: 60px;
+    margin-top: 20px;
+    border-radius: 100px;
+
+}
+.umera .amy h4{
+    margin-top: 20px;
+}
+.umera .amy h4 a{
+    color: #000b39;
+    text-decoration: none;
+}
+.umera .amy{
+    background-color: white;
+    padding: 20px;
+    border-radius: 7px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+
+}
+.umera .amy:hover{
+    color: white;
+    background-color: #000b39;
+}
+.umera .amy:hover a{
+    color: white;
+}
+
+
+/*service ends
+====================================*/
+
+
+
+.footer{
+    background-color: #000b39;
+    color: white;
+}
+
+.nav-item a{
+    color: rgb(247, 5, 5);
+}
+.nav-item a{
+    color: rgb(253, 252, 252);
+    font-weight: bold;
+}
+
+.nav-item a:hover{
+    text-decoration: underline;
+    color: darkgoldenrod;
+    font-weight: bolder;
+    transition: ease 0.3s;
+    box-shadow: gainsboro;
+}
+
+
+
+
+<div class="col-sm-12 col-md-12 col-lg-6 mt-3 message order-1 order-lg-2">
+  <form action=""class="myform" method="post" enctype="multipart/form-data">
+    <div class="row">
+      <span>Want to Message us?</span>
+        <div class="col-sm-12 col-md-12 col-lg-6 mt-1">
+          <label for="name">Enter Name</label>
+          <input type="text" name="phone" id="name" placeholder="Enter Full Name" class="form-control"required>
+        </div>
+        <div class="col-sm-12 col-md-12 col-lg-6 mt-1">
+          <label for="phone">Phone Number</label>
+          <input type="text" name="address" id="phone" placeholder="Enter Phone no.." class="form-control" required>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-12 col-md-12 col-lg-6 mt-1">
+          <label for="phone">State</label>
+          <input type="text" name="state" id="name" placeholder="Enter Your State" class="form-control"required>
+        </div>
+        <div class="col-sm-12 col-md-12 col-lg-6 mt-1">
+          <label for="address">Your Address</label>
+          <input type="text" name="address" id="address" placeholder="Enter Your Address" class="form-control" required>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-12 mt-1">
+          <label for="subject">Subject</label>
+          <input type="text" name="sublect" id="subject" placeholder="Enter Subject" class="form-control" required>
+
+        </div>
+        
+        <div class="col-12 mt-1">
+          <label for="message">Message</label>
+          <textarea name="message" class="form-control" id="Message" placeholder="Write your message" cols="30" rows="10"></textarea>       
+        </div>
+        <div class="col-12 mt-3 text-center" style="padding: 3px;">
+          <button type="submit" title="Send Mesage" style="background-color: #000b39; color: white; border-radius: 4px;"> Send Message</button>
+        </div>
+    </div>
+  </form>
+
+</div>
+
+ </div>
